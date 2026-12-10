@@ -1,0 +1,29 @@
+<div class="page-header">
+  <h2 class="page-title">Catàleg de tasques</h2>
+  <a class="button primary" routerLink="/gestio/nova">+ Nova tasca</a>
+</div>
+
+<app-task-filters
+  [categories]="categories"
+  [initialCriteria]="criteria()"
+  (criteriaChange)="onCriteriaChange($event)"
+/>
+
+@if (error(); as errorMessage) {
+  <div class="error-banner" role="alert">
+    <div>
+      <p class="error-title">No s'han pogut carregar les tasques</p>
+      <p>{{ errorMessage }}</p>
+    </div>
+    <button type="button" (click)="retry()">Reintentar</button>
+  </div>
+}
+
+@if (loading()) {
+  <p class="loading" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    Carregant tasques des de l'API…
+  </p>
+} @else if (!error()) {
+  <app-task-list [tasks]="tasks()" (taskSelected)="openTask($event)" />
+}

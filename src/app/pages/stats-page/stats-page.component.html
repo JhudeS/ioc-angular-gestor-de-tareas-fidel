@@ -1,0 +1,50 @@
+<h2 class="page-title">Estadístiques</h2>
+
+@switch (state().status) {
+  @case ('loading') {
+    <p class="loading" role="status">
+      <span class="spinner" aria-hidden="true"></span>
+      Calculant estadístiques…
+    </p>
+  }
+  @case ('error') {
+    <div class="error-banner" role="alert">
+      <p class="error-title">No s'han pogut carregar les tasques. Comprova que l'API està en marxa.</p>
+    </div>
+  }
+  @default {
+    <dl class="kpis">
+      <div><dt>Tasques</dt><dd>{{ total() }}</dd></div>
+      <div><dt>Hores estimades</dt><dd>{{ totalHours() }} h</dd></div>
+      <div><dt>Destacades</dt><dd>{{ featured() }}</dd></div>
+    </dl>
+
+    <div class="groups">
+      <section aria-labelledby="by-category">
+        <h3 id="by-category">Per categoria</h3>
+        <ul class="bars">
+          @for (row of byCategory(); track row.label) {
+            <li>
+              <a [routerLink]="['/tasques']" [queryParams]="{ cat: row.label }">{{ row.label }}</a>
+              <span class="bar" [style.width.%]="row.percent" aria-hidden="true"></span>
+              <span class="count">{{ row.count }}</span>
+            </li>
+          }
+        </ul>
+      </section>
+
+      <section aria-labelledby="by-status">
+        <h3 id="by-status">Per estat</h3>
+        <ul class="bars">
+          @for (row of byStatus(); track row.label) {
+            <li>
+              <span>{{ row.label }}</span>
+              <span class="bar" [style.width.%]="row.percent" aria-hidden="true"></span>
+              <span class="count">{{ row.count }}</span>
+            </li>
+          }
+        </ul>
+      </section>
+    </div>
+  }
+}

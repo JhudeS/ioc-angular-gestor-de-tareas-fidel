@@ -2,8 +2,10 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  box-sizing: border-box;
   width: 100%;
-  padding: 14px;
+  height: 100%;
+  padding: 12px 14px;
   font: inherit;
   color: inherit;
   text-align: left;
@@ -19,7 +21,7 @@
   &.selected {
     background: #eaf3fa;
     border: 2px solid #1d4e6b;
-    padding: 13px;
+    padding: 11px 13px;
   }
 }
 
@@ -30,7 +32,10 @@
 }
 
 .title {
+  overflow: hidden;
   font-weight: bold;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .date {

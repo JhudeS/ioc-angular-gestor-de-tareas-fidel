@@ -110,6 +110,994 @@
       "data_limit": "2026-12-18T09:00:00",
       "estat": "pendent",
       "hores_estimades": "12"
+    },
+    {
+      "id": "13",
+      "titol": "Llegir el material de lazy loading #13",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir el material de lazy loading.",
+      "categoria": "estudis",
+      "data_limit": "2027-03-04T17:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1",
+      "destacada": true
+    },
+    {
+      "id": "14",
+      "titol": "Sortir a caminar després de dinar #14",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): sortir a caminar després de dinar.",
+      "categoria": "salut",
+      "data_limit": "2026-12-10T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "15",
+      "titol": "Repassar el tema de navegació amb Angular Router #15",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): repassar el tema de navegació amb Angular Router.",
+      "categoria": "estudis",
+      "data_limit": "2027-01-09T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "16",
+      "titol": "Fer els exercicis de signals i serveis #16",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): fer els exercicis de signals i serveis.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-10T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "17",
+      "titol": "Planificar el viatge de Nadal #17",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-01-06T17:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "18",
+      "titol": "Llegir un capítol del llibre #18",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir un capítol del llibre.",
+      "categoria": "personal",
+      "data_limit": "2027-02-01T20:00:00",
+      "estat": "completada",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "19",
+      "titol": "Planificar el viatge de Nadal #19",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-03-14T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "20",
+      "titol": "Llegir el material de lazy loading #20",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir el material de lazy loading.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-09T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "21",
+      "titol": "Reparar la persiana del menjador #21",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-03-18T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "2",
+      "destacada": true
+    },
+    {
+      "id": "22",
+      "titol": "Revisar la documentació de Angular CDK #22",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): revisar la documentació de Angular CDK.",
+      "categoria": "estudis",
+      "data_limit": "2027-03-21T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "23",
+      "titol": "Llegir un capítol del llibre #23",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir un capítol del llibre.",
+      "categoria": "personal",
+      "data_limit": "2027-01-21T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "24",
+      "titol": "Reparar la persiana del menjador #24",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-01-20T09:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "25",
+      "titol": "Revisar l'informe de vendes del trimestre #25",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): revisar l'informe de vendes del trimestre.",
+      "categoria": "feina",
+      "data_limit": "2026-12-12T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "4",
+      "destacada": true
+    },
+    {
+      "id": "26",
+      "titol": "Organitzar l'armari de l'habitació #26",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): organitzar l'armari de l'habitació.",
+      "categoria": "casa",
+      "data_limit": "2027-03-05T20:00:00",
+      "estat": "completada",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "27",
+      "titol": "Preparar els apunts de formularis reactius #27",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar els apunts de formularis reactius.",
+      "categoria": "estudis",
+      "data_limit": "2027-01-10T12:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "28",
+      "titol": "Respondre els correus de clients pendents #28",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): respondre els correus de clients pendents.",
+      "categoria": "feina",
+      "data_limit": "2027-03-02T10:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "29",
+      "titol": "Trucar a la família #29",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): trucar a la família.",
+      "categoria": "personal",
+      "data_limit": "2027-01-15T17:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1",
+      "destacada": true
+    },
+    {
+      "id": "30",
+      "titol": "Documentar el procés de facturació #30",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): documentar el procés de facturació.",
+      "categoria": "feina",
+      "data_limit": "2027-01-06T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "31",
+      "titol": "Comprar fruita i verdura #31",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): comprar fruita i verdura.",
+      "categoria": "casa",
+      "data_limit": "2027-02-04T17:00:00",
+      "estat": "completada",
+      "hores_estimades": "2"
+    },
+    {
+      "id": "32",
+      "titol": "Preparar els apunts de formularis reactius #32",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar els apunts de formularis reactius.",
+      "categoria": "estudis",
+      "data_limit": "2027-03-14T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "33",
+      "titol": "Demanar cita a la metgessa de capçalera #33",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): demanar cita a la metgessa de capçalera.",
+      "categoria": "salut",
+      "data_limit": "2027-01-16T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "34",
+      "titol": "Planificar el viatge de Nadal #34",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-01-25T17:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "35",
+      "titol": "Reparar la persiana del menjador #35",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-03-04T09:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "6",
+      "destacada": true
+    },
+    {
+      "id": "36",
+      "titol": "Practicar les proves de Vitest #36",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-06T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "37",
+      "titol": "Pagar la factura de la llum #37",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): pagar la factura de la llum.",
+      "categoria": "casa",
+      "data_limit": "2027-01-17T12:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "38",
+      "titol": "Respondre els correus de clients pendents #38",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): respondre els correus de clients pendents.",
+      "categoria": "feina",
+      "data_limit": "2027-01-21T09:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "39",
+      "titol": "Regar les plantes del balcó #39",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): regar les plantes del balcó.",
+      "categoria": "casa",
+      "data_limit": "2026-12-28T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "40",
+      "titol": "Preparar el menú saludable de la setmana #40",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar el menú saludable de la setmana.",
+      "categoria": "salut",
+      "data_limit": "2026-12-07T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "41",
+      "titol": "Comprar fruita i verdura #41",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): comprar fruita i verdura.",
+      "categoria": "casa",
+      "data_limit": "2027-03-13T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "42",
+      "titol": "Fer els exercicis de signals i serveis #42",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): fer els exercicis de signals i serveis.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-22T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "8",
+      "destacada": true
+    },
+    {
+      "id": "43",
+      "titol": "Documentar el procés de facturació #43",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): documentar el procés de facturació.",
+      "categoria": "feina",
+      "data_limit": "2026-12-20T17:00:00",
+      "estat": "completada",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "44",
+      "titol": "Repassar el tema de navegació amb Angular Router #44",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): repassar el tema de navegació amb Angular Router.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-12T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "45",
+      "titol": "Revisar l'informe de vendes del trimestre #45",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): revisar l'informe de vendes del trimestre.",
+      "categoria": "feina",
+      "data_limit": "2027-03-18T17:00:00",
+      "estat": "pendent",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "46",
+      "titol": "Preparar el menú saludable de la setmana #46",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar el menú saludable de la setmana.",
+      "categoria": "salut",
+      "data_limit": "2026-12-04T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "47",
+      "titol": "Preparar el menú saludable de la setmana #47",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar el menú saludable de la setmana.",
+      "categoria": "salut",
+      "data_limit": "2027-03-28T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "2"
+    },
+    {
+      "id": "48",
+      "titol": "Preparar el menú saludable de la setmana #48",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar el menú saludable de la setmana.",
+      "categoria": "salut",
+      "data_limit": "2027-01-04T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "49",
+      "titol": "Pagar la factura de la llum #49",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): pagar la factura de la llum.",
+      "categoria": "casa",
+      "data_limit": "2027-02-28T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "50",
+      "titol": "Documentar el procés de facturació #50",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): documentar el procés de facturació.",
+      "categoria": "feina",
+      "data_limit": "2026-12-10T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "51",
+      "titol": "Ordenar les fotos del mòbil #51",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): ordenar les fotos del mòbil.",
+      "categoria": "personal",
+      "data_limit": "2026-12-17T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "52",
+      "titol": "Netejar la cuina i el bany #52",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): netejar la cuina i el bany.",
+      "categoria": "casa",
+      "data_limit": "2027-01-25T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "53",
+      "titol": "Reparar la persiana del menjador #53",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-02-15T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "54",
+      "titol": "Reparar la persiana del menjador #54",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-02-12T10:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "55",
+      "titol": "Planificar el viatge de Nadal #55",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-02-10T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "56",
+      "titol": "Revisar l'informe de vendes del trimestre #56",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): revisar l'informe de vendes del trimestre.",
+      "categoria": "feina",
+      "data_limit": "2027-01-13T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "57",
+      "titol": "Comprar fruita i verdura #57",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): comprar fruita i verdura.",
+      "categoria": "casa",
+      "data_limit": "2026-12-20T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "58",
+      "titol": "Preparar la presentació de resultats per a l'equip #58",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar la presentació de resultats per a l'equip.",
+      "categoria": "feina",
+      "data_limit": "2027-03-06T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "59",
+      "titol": "Renovar la recepta de la farmàcia #59",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): renovar la recepta de la farmàcia.",
+      "categoria": "salut",
+      "data_limit": "2027-01-24T20:00:00",
+      "estat": "completada",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "60",
+      "titol": "Sortir a caminar després de dinar #60",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): sortir a caminar després de dinar.",
+      "categoria": "salut",
+      "data_limit": "2027-03-08T10:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "61",
+      "titol": "Reparar la persiana del menjador #61",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-03-21T17:00:00",
+      "estat": "completada",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "62",
+      "titol": "Organitzar l'armari de l'habitació #62",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): organitzar l'armari de l'habitació.",
+      "categoria": "casa",
+      "data_limit": "2027-03-15T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "63",
+      "titol": "Ordenar les fotos del mòbil #63",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): ordenar les fotos del mòbil.",
+      "categoria": "personal",
+      "data_limit": "2027-02-23T17:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "64",
+      "titol": "Actualitzar el pressupost de projecte web #64",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): actualitzar el pressupost de projecte web.",
+      "categoria": "feina",
+      "data_limit": "2027-02-21T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "65",
+      "titol": "Demanar cita a la metgessa de capçalera #65",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): demanar cita a la metgessa de capçalera.",
+      "categoria": "salut",
+      "data_limit": "2027-03-21T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "66",
+      "titol": "Respondre els correus de clients pendents #66",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): respondre els correus de clients pendents.",
+      "categoria": "feina",
+      "data_limit": "2026-12-05T10:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "3",
+      "destacada": true
+    },
+    {
+      "id": "67",
+      "titol": "Fer els exercicis de signals i serveis #67",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): fer els exercicis de signals i serveis.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-25T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4",
+      "destacada": true
+    },
+    {
+      "id": "68",
+      "titol": "Comprar fruita i verdura #68",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): comprar fruita i verdura.",
+      "categoria": "casa",
+      "data_limit": "2027-02-21T20:00:00",
+      "estat": "completada",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "69",
+      "titol": "Demanar cita a la metgessa de capçalera #69",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): demanar cita a la metgessa de capçalera.",
+      "categoria": "salut",
+      "data_limit": "2026-12-23T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "70",
+      "titol": "Planificar el viatge de Nadal #70",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-03-17T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "71",
+      "titol": "Actualitzar el pressupost de projecte web #71",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): actualitzar el pressupost de projecte web.",
+      "categoria": "feina",
+      "data_limit": "2027-01-06T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "72",
+      "titol": "Pagar la factura de la llum #72",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): pagar la factura de la llum.",
+      "categoria": "casa",
+      "data_limit": "2027-01-11T17:00:00",
+      "estat": "pendent",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "73",
+      "titol": "Regar les plantes del balcó #73",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): regar les plantes del balcó.",
+      "categoria": "casa",
+      "data_limit": "2027-02-01T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5",
+      "destacada": true
+    },
+    {
+      "id": "74",
+      "titol": "Trucar a la família #74",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): trucar a la família.",
+      "categoria": "personal",
+      "data_limit": "2027-01-08T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "75",
+      "titol": "Planificar el viatge de Nadal #75",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-03-27T17:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "76",
+      "titol": "Planificar el viatge de Nadal #76",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-03-04T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "77",
+      "titol": "Sortir a caminar després de dinar #77",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): sortir a caminar després de dinar.",
+      "categoria": "salut",
+      "data_limit": "2026-12-24T10:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "78",
+      "titol": "Renovar la recepta de la farmàcia #78",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): renovar la recepta de la farmàcia.",
+      "categoria": "salut",
+      "data_limit": "2027-02-27T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "79",
+      "titol": "Planificar la reunió de coordinació setmanal #79",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar la reunió de coordinació setmanal.",
+      "categoria": "feina",
+      "data_limit": "2027-03-11T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "80",
+      "titol": "Sortir a caminar després de dinar #80",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): sortir a caminar després de dinar.",
+      "categoria": "salut",
+      "data_limit": "2027-01-18T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "81",
+      "titol": "Planificar el viatge de Nadal #81",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-02-23T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5",
+      "destacada": true
+    },
+    {
+      "id": "82",
+      "titol": "Practicar les proves de Vitest #82",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-09T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "83",
+      "titol": "Llegir el material de lazy loading #83",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir el material de lazy loading.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-08T12:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "6",
+      "destacada": true
+    },
+    {
+      "id": "84",
+      "titol": "Preparar el menú saludable de la setmana #84",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar el menú saludable de la setmana.",
+      "categoria": "salut",
+      "data_limit": "2027-02-03T20:00:00",
+      "estat": "completada",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "85",
+      "titol": "Fer estiraments al matí #85",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): fer estiraments al matí.",
+      "categoria": "salut",
+      "data_limit": "2027-01-06T09:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "86",
+      "titol": "Organitzar l'armari de l'habitació #86",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): organitzar l'armari de l'habitació.",
+      "categoria": "casa",
+      "data_limit": "2027-03-25T17:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "2"
+    },
+    {
+      "id": "87",
+      "titol": "Trucar a la família #87",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): trucar a la família.",
+      "categoria": "personal",
+      "data_limit": "2027-03-01T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "88",
+      "titol": "Practicar les proves de Vitest #88",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-25T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "89",
+      "titol": "Regar les plantes del balcó #89",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): regar les plantes del balcó.",
+      "categoria": "casa",
+      "data_limit": "2027-03-07T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "4",
+      "destacada": true
+    },
+    {
+      "id": "90",
+      "titol": "Planificar el viatge de Nadal #90",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2026-12-06T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "1",
+      "destacada": true
+    },
+    {
+      "id": "91",
+      "titol": "Organitzar l'armari de l'habitació #91",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): organitzar l'armari de l'habitació.",
+      "categoria": "casa",
+      "data_limit": "2027-01-28T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "92",
+      "titol": "Preparar la presentació de resultats per a l'equip #92",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar la presentació de resultats per a l'equip.",
+      "categoria": "feina",
+      "data_limit": "2027-01-22T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "93",
+      "titol": "Llegir un capítol del llibre #93",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir un capítol del llibre.",
+      "categoria": "personal",
+      "data_limit": "2027-01-06T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "94",
+      "titol": "Documentar el procés de facturació #94",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): documentar el procés de facturació.",
+      "categoria": "feina",
+      "data_limit": "2027-03-09T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "95",
+      "titol": "Escriure al diari personal #95",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): escriure al diari personal.",
+      "categoria": "personal",
+      "data_limit": "2027-02-16T12:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "96",
+      "titol": "Preparar la presentació de resultats per a l'equip #96",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): preparar la presentació de resultats per a l'equip.",
+      "categoria": "feina",
+      "data_limit": "2027-02-05T10:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "2"
+    },
+    {
+      "id": "97",
+      "titol": "Practicar les proves de Vitest #97",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-22T17:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "98",
+      "titol": "Llegir el material de lazy loading #98",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): llegir el material de lazy loading.",
+      "categoria": "estudis",
+      "data_limit": "2027-01-06T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1"
+    },
+    {
+      "id": "99",
+      "titol": "Reparar la persiana del menjador #99",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2026-12-16T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "6"
+    },
+    {
+      "id": "100",
+      "titol": "Sortir a caminar després de dinar #100",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): sortir a caminar després de dinar.",
+      "categoria": "salut",
+      "data_limit": "2027-02-15T12:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "101",
+      "titol": "Anar a córrer 30 minuts #101",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): anar a córrer 30 minuts.",
+      "categoria": "salut",
+      "data_limit": "2027-03-24T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "102",
+      "titol": "Trucar a la família #102",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): trucar a la família.",
+      "categoria": "personal",
+      "data_limit": "2027-03-03T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "103",
+      "titol": "Planificar el viatge de Nadal #103",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-02-20T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "104",
+      "titol": "Practicar les proves de Vitest #104",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-05T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "3"
+    },
+    {
+      "id": "105",
+      "titol": "Reparar la persiana del menjador #105",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-02-21T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "106",
+      "titol": "Comprar el regal d'aniversari #106",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): comprar el regal d'aniversari.",
+      "categoria": "personal",
+      "data_limit": "2027-02-19T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "107",
+      "titol": "Planificar la reunió de coordinació setmanal #107",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar la reunió de coordinació setmanal.",
+      "categoria": "feina",
+      "data_limit": "2027-02-05T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "8"
+    },
+    {
+      "id": "108",
+      "titol": "Revisar l'informe de vendes del trimestre #108",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): revisar l'informe de vendes del trimestre.",
+      "categoria": "feina",
+      "data_limit": "2027-01-21T10:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "109",
+      "titol": "Planificar la reunió de coordinació setmanal #109",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar la reunió de coordinació setmanal.",
+      "categoria": "feina",
+      "data_limit": "2027-02-27T09:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "110",
+      "titol": "Planificar el viatge de Nadal #110",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): planificar el viatge de Nadal.",
+      "categoria": "personal",
+      "data_limit": "2027-01-18T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "111",
+      "titol": "Netejar la cuina i el bany #111",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): netejar la cuina i el bany.",
+      "categoria": "casa",
+      "data_limit": "2027-03-21T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "112",
+      "titol": "Pagar la factura de la llum #112",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): pagar la factura de la llum.",
+      "categoria": "casa",
+      "data_limit": "2026-12-02T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "4",
+      "destacada": true
+    },
+    {
+      "id": "113",
+      "titol": "Renovar la recepta de la farmàcia #113",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): renovar la recepta de la farmàcia.",
+      "categoria": "salut",
+      "data_limit": "2027-03-03T09:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "2"
+    },
+    {
+      "id": "114",
+      "titol": "Fer els exercicis de signals i serveis #114",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): fer els exercicis de signals i serveis.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-07T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "0.5"
+    },
+    {
+      "id": "115",
+      "titol": "Escriure al diari personal #115",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): escriure al diari personal.",
+      "categoria": "personal",
+      "data_limit": "2027-03-17T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "116",
+      "titol": "Practicar les proves de Vitest #116",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2026-12-23T09:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5"
+    },
+    {
+      "id": "117",
+      "titol": "Repassar el tema de navegació amb Angular Router #117",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): repassar el tema de navegació amb Angular Router.",
+      "categoria": "estudis",
+      "data_limit": "2027-02-25T20:00:00",
+      "estat": "en_curs",
+      "hores_estimades": "3",
+      "destacada": true
+    },
+    {
+      "id": "118",
+      "titol": "Trucar a la família #118",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): trucar a la família.",
+      "categoria": "personal",
+      "data_limit": "2026-12-19T20:00:00",
+      "estat": "pendent",
+      "hores_estimades": "1.5",
+      "destacada": true
+    },
+    {
+      "id": "119",
+      "titol": "Reparar la persiana del menjador #119",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): reparar la persiana del menjador.",
+      "categoria": "casa",
+      "data_limit": "2027-03-21T12:00:00",
+      "estat": "completada",
+      "hores_estimades": "4"
+    },
+    {
+      "id": "120",
+      "titol": "Practicar les proves de Vitest #120",
+      "descripcio": "Tasca generada per a la llista virtualitzada (EAC4): practicar les proves de Vitest.",
+      "categoria": "estudis",
+      "data_limit": "2027-03-12T10:00:00",
+      "estat": "completada",
+      "hores_estimades": "8"
     }
   ]
 }

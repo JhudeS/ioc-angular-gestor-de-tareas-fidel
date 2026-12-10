@@ -1,0 +1,57 @@
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 420px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background: #f5f7fa;
+  border: 1px solid #c8d0d8;
+  border-radius: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid #9aa5b1;
+  border-radius: 4px;
+}
+
+.info,
+.error,
+.hint {
+  margin: 0;
+}
+
+.info {
+  padding: 12px 14px;
+  background: #eaf3fa;
+  border-radius: 8px;
+}
+
+.error {
+  padding: 12px 14px;
+  color: #7a0016;
+  background: #fde8ec;
+  border: 1px solid #d36b80;
+  border-radius: 8px;
+}
+
+.hint {
+  color: #52606d;
+}

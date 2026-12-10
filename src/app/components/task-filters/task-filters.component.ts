@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Input, Output, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
-import { Subject, debounceTime, distinctUntilChanged, filter, map, merge } from 'rxjs';
+import { Subject, debounceTime, filter, map, merge } from 'rxjs';
 import {
   MAX_SEARCH_LENGTH,
   MIN_SEARCH_LENGTH,
@@ -21,6 +21,20 @@ import { termHasResultsValidator } from '../../validators/term-has-results.valid
 export class TaskFilters {
   @Input({ required: true }) public categories: readonly TaskCategory[] = [];
   @Output() public criteriaChange = new EventEmitter<TaskFilterCriteria>();
+
+  @Input() public set initialCriteria(criteria: TaskFilterCriteria | null) {
+    if (!criteria) {
+      return;
+    }
+    const current = this.currentCriteria();
+    if (current.text === criteria.text && current.category === criteria.category) {
+      return;
+    }
+    this.form.setValue({ text: criteria.text, category: criteria.category }, { emitEvent: false });
+    this.lastEmitted = criteria;
+  }
+
+  private lastEmitted: TaskFilterCriteria | null = null;
 
   private readonly taskService = inject(TaskService);
   private readonly searchHistory = inject(SearchHistoryService);
@@ -44,10 +58,13 @@ export class TaskFilters {
       .pipe(
         filter(() => !this.hasSyncTextError()),
         map(() => this.currentCriteria()),
-        distinctUntilChanged((a, b) => a.text === b.text && a.category === b.category),
+        filter((criteria) => !this.sameAsLastEmitted(criteria)),
         takeUntilDestroyed(),
       )
-      .subscribe((criteria) => this.criteriaChange.emit(criteria));
+      .subscribe((criteria) => {
+        this.lastEmitted = criteria;
+        this.criteriaChange.emit(criteria);
+      });
 
     this.text.statusChanges
       .pipe(
@@ -92,6 +109,11 @@ export class TaskFilters {
 
   public clearHistory(): void {
     this.searchHistory.clear();
+  }
+
+  private sameAsLastEmitted(criteria: TaskFilterCriteria): boolean {
+    const last = this.lastEmitted;
+    return !!last && last.text === criteria.text && last.category === criteria.category;
   }
 
   private hasSyncTextError(): boolean {

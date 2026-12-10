@@ -5,7 +5,7 @@
 | Dada | Valor |
 |---|---|
 | Eina | `json-server` 1.0.0-beta (devDependency) |
-| Fitxer de dades | `tools/api/tasques.json` (12 tasques) |
+| Fitxer de dades | `tools/api/tasques.json` (120 tasques: les 12 originals + 108 generades a l'EAC4 per a la llista virtualitzada) |
 | Script | `"api": "json-server tools/api/tasques.json --port 4301"` |
 | Comanda | `npm run api` |
 | URL base | `http://localhost:4301` |

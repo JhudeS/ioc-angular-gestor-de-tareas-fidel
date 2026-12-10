@@ -1,19 +1,20 @@
+@let item = task();
 <button
   type="button"
   class="task-card"
-  [class.selected]="selected"
-  [attr.aria-pressed]="selected"
-  (click)="taskSelected.emit(task)"
+  [class.selected]="selected()"
+  [attr.aria-label]="'Veure el detall de ' + item.title"
+  (click)="taskSelected.emit(item)"
 >
   <span class="badges">
-    <app-task-badge [label]="task.category" />
-    <app-task-badge [label]="task.status" [status]="true" />
-    @if (task.featured) {
+    <app-task-badge [label]="item.category" />
+    <app-task-badge [label]="item.status" [status]="true" />
+    @if (item.featured) {
       <app-task-badge label="Destacada" [featured]="true" />
     }
   </span>
-  <span class="title">{{ task.title }}</span>
+  <span class="title">{{ item.title }}</span>
   <span class="date">
-    Data límit: {{ task.dueDate ? (task.dueDate | date: 'dd/MM/yyyy') : 'Sense data' }}
+    Data límit: {{ item.dueDate ? (item.dueDate | date: 'dd/MM/yyyy') : 'Sense data' }}
   </span>
 </button>

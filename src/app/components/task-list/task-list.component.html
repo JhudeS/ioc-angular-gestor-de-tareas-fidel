@@ -1,25 +1,32 @@
 <section aria-labelledby="task-list-title">
   <h2 id="task-list-title">Tasques</h2>
   <p class="counter" role="status" aria-live="polite">
-    @if (tasks.length === 1) {
+    @if (tasks().length === 1) {
       S'ha trobat 1 tasca
     } @else {
-      S'han trobat {{ tasks.length }} tasques
+      S'han trobat {{ tasks().length }} tasques
     }
   </p>
 
-  @if (tasks.length > 0) {
-    <ul class="task-list">
-      @for (task of tasks; track task.id) {
-        <li>
+  @if (tasks().length > 0) {
+    <cdk-virtual-scroll-viewport
+      class="viewport"
+      [itemSize]="rowHeight"
+      minBufferPx="208"
+      maxBufferPx="416"
+      tabindex="0"
+      aria-label="Llista de tasques (desplaçable)"
+    >
+      <ul class="task-list">
+        <li *cdkVirtualFor="let task of tasks(); trackBy: trackById" class="row">
           <app-task-card
             [task]="task"
-            [selected]="task.id === selectedTaskId"
+            [selected]="task.id === selectedTaskId()"
             (taskSelected)="taskSelected.emit($event)"
           />
         </li>
-      }
-    </ul>
+      </ul>
+    </cdk-virtual-scroll-viewport>
   } @else {
     <p class="empty">No s'ha trobat cap tasca amb aquests filtres.</p>
   }

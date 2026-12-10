@@ -1,90 +1,41 @@
-import { provideHttpClient } from '@angular/common/http';
-import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
+import { provideRouter, Router } from '@angular/router';
 import { App } from './app.component';
-import { environment } from '../environments/environment';
-import { TaskApiResponse } from './models/task-api.model';
+import { routes } from './app.routes';
+import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
 
-const TASKS_URL = `${environment.apiUrl}/tasques`;
-
-const API_TASKS: TaskApiResponse[] = [
-  {
-    id: '1',
-    titol: "  Lliurar l'EAC3 d'Angular ",
-    descripcio: 'Serveis HTTP i formularis',
-    categoria: 'estudis',
-    data_limit: '2026-11-24T23:55:00',
-    estat: 'en_curs',
-    hores_estimades: '6',
-    destacada: true,
-  },
-  {
-    id: '2',
-    titol: 'Preparar la reunió de seguiment',
-    categoria: 'feina',
-    data_limit: '2026-11-26T10:00:00',
-    estat: 'pendent',
-    hores_estimades: '2',
-  },
-];
-
-describe('App', () => {
-  let httpTesting: HttpTestingController;
-
+describe('App (shell)', () => {
   beforeEach(async () => {
-    localStorage.clear();
+    sessionStorage.clear();
     await TestBed.configureTestingModule({
       imports: [App],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideRouter(routes), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
-    httpTesting = TestBed.inject(HttpTestingController);
   });
 
-  afterEach(() => httpTesting.verify());
-
-  it('should render title', async () => {
+  it('renders the title and the main navigation with four destinations', async () => {
     const fixture = TestBed.createComponent(App);
-    httpTesting.expectOne(TASKS_URL).flush(API_TASKS);
     await fixture.whenStable();
 
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain('Gestor de Tasques');
+
+    const links = [...compiled.querySelectorAll('app-main-nav a')].map((a) => a.getAttribute('href'));
+    expect(links).toEqual(['/tasques', '/estadistiques', '/gestio/nova', '/login']);
   });
 
-  it('shows the loading state and then the adapted tasks from the API', async () => {
-    const fixture = TestBed.createComponent(App);
-    fixture.detectChanges();
-    const compiled = fixture.nativeElement as HTMLElement;
-
-    expect(compiled.querySelector('.loading')?.textContent).toContain('Carregant tasques');
-
-    httpTesting.expectOne(TASKS_URL).flush(API_TASKS);
-    await fixture.whenStable();
-
-    expect(compiled.querySelector('.loading')).toBeNull();
-    expect(compiled.querySelectorAll('app-task-card').length).toBe(2);
-    expect(compiled.querySelector('app-task-card .title')?.textContent?.trim()).toBe(
-      "Lliurar l'EAC3 d'Angular",
-    );
+  it('redirects unknown URLs to /tasques (wildcard route)', async () => {
+    const router = TestBed.inject(Router);
+    TestBed.createComponent(App);
+    await router.navigateByUrl('/ruta-que-no-existeix');
+    expect(router.url).toBe('/tasques');
   });
 
-  it('shows the error banner and retries the last search', async () => {
-    const fixture = TestBed.createComponent(App);
-    httpTesting
-      .expectOne(TASKS_URL)
-      .error(new ProgressEvent('error'), { status: 0, statusText: 'Unknown Error' });
-    await fixture.whenStable();
-
-    const compiled = fixture.nativeElement as HTMLElement;
-    const banner = compiled.querySelector('.error-banner');
-    expect(banner?.getAttribute('role')).toBe('alert');
-    expect(banner?.textContent).toContain("L'API no respon");
-
-    banner?.querySelector('button')?.click();
-    httpTesting.expectOne(TASKS_URL).flush(API_TASKS);
-    await fixture.whenStable();
-
-    expect(compiled.querySelector('.error-banner')).toBeNull();
-    expect(compiled.querySelectorAll('app-task-card').length).toBe(2);
+  it('redirects /gestio/nova to /login with returnUrl when there is no session', async () => {
+    const router = TestBed.inject(Router);
+    TestBed.createComponent(App);
+    await router.navigateByUrl('/gestio/nova');
+    expect(router.url).toBe('/login?returnUrl=%2Fgestio%2Fnova');
   });
 });

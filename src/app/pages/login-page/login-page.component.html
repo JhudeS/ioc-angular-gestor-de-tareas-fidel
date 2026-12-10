@@ -1,0 +1,41 @@
+<section class="login" aria-labelledby="login-title">
+  <h2 id="login-title" class="page-title">Accés</h2>
+
+  @if (user(); as current) {
+    <p class="info" role="status">Has iniciat sessió com a <strong>{{ current.username }}</strong>.</p>
+    <button type="button" class="button" (click)="logout()">Tancar la sessió</button>
+  } @else {
+    @if (hasReturnUrl) {
+      <p class="info" role="status">
+        Cal iniciar sessió per accedir a <code>{{ returnUrl }}</code>.
+      </p>
+    }
+
+    <form [formGroup]="form" (ngSubmit)="submit()" aria-label="Inici de sessió" novalidate>
+      <div class="field">
+        <label for="login-username">Usuari</label>
+        <input id="login-username" type="text" autocomplete="username" formControlName="username" />
+      </div>
+      <div class="field">
+        <label for="login-password">Contrasenya</label>
+        <input
+          id="login-password"
+          type="password"
+          autocomplete="current-password"
+          formControlName="password"
+        />
+      </div>
+
+      @if (errorMessage(); as message) {
+        <p class="error" role="alert">{{ message }}</p>
+      }
+
+      <button type="submit" class="button primary">Entrar</button>
+    </form>
+
+    <p class="hint">
+      Credencials de prova: usuari <code>{{ demo.username }}</code> · contrasenya
+      <code>{{ demo.password }}</code>
+    </p>
+  }
+</section>

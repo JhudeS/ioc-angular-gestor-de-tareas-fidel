@@ -1,0 +1,33 @@
+.related {
+  padding: 20px;
+  border: 1px solid #c8d0d8;
+  border-radius: 8px;
+}
+
+h3 {
+  margin: 0 0 12px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+a {
+  color: #1d4e6b;
+}
+
+.status {
+  color: #52606d;
+  white-space: nowrap;
+}

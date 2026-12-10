@@ -1,0 +1,111 @@
+<button type="button" class="button back" (click)="backToList()">← Tornar al llistat</button>
+
+@switch (state().status) {
+  @case ('loading') {
+    <p class="loading" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      Carregant la tasca {{ id() }}…
+    </p>
+  }
+  @case ('error') {
+    <div class="error-banner" role="alert">
+      <div>
+        <p class="error-title">No s'ha pogut carregar la tasca «{{ id() }}»</p>
+        <p>{{ errorMessage() }}</p>
+      </div>
+      <a routerLink="/tasques">Anar al catàleg</a>
+    </div>
+  }
+  @case ('ok') {
+    @if (task(); as item) {
+      <article class="task" aria-labelledby="task-title">
+        <header class="task-header">
+          <h2 id="task-title" class="page-title">{{ item.title }}</h2>
+          <p class="badges">
+            <app-task-badge [label]="item.category" />
+            <app-task-badge [label]="item.status" [status]="true" />
+            @if (item.featured) {
+              <app-task-badge label="Destacada" [featured]="true" />
+            }
+          </p>
+        </header>
+
+        <nav class="tabs" aria-label="Seccions del detall">
+          <ul role="tablist">
+            @for (tabItem of tabs; track tabItem.id) {
+              <li role="presentation">
+                <a
+                  role="tab"
+                  [id]="'tab-' + tabItem.id"
+                  [routerLink]="[]"
+                  [queryParams]="{ tab: tabItem.id }"
+                  queryParamsHandling="merge"
+                  [class.active]="tab() === tabItem.id"
+                  [attr.aria-selected]="tab() === tabItem.id"
+                  aria-controls="tab-panel"
+                >
+                  {{ tabItem.label }}
+                </a>
+              </li>
+            }
+          </ul>
+        </nav>
+
+        <section id="tab-panel" class="panel" role="tabpanel" [attr.aria-labelledby]="'tab-' + tab()">
+          @switch (tab()) {
+            @case ('planificacio') {
+              <h3>Planificació</h3>
+              <dl>
+                <dt>Data límit</dt>
+                <dd>{{ item.dueDate ? (item.dueDate | date: 'dd/MM/yyyy') : 'Sense data' }}</dd>
+                <dt>Temps restant</dt>
+                <dd>
+                  @if (daysLeft() === null) {
+                    Sense data límit
+                  } @else if (daysLeft()! < 0) {
+                    Vençuda fa {{ -daysLeft()! }} dies
+                  } @else if (daysLeft() === 0) {
+                    Venç avui
+                  } @else {
+                    Queden {{ daysLeft() }} dies
+                  }
+                </dd>
+                <dt>Hores estimades</dt>
+                <dd>{{ item.estimatedHours }} h</dd>
+              </dl>
+            }
+            @case ('estat') {
+              <h3>Estat</h3>
+              <ol class="steps">
+                @for (status of statuses; track status; let i = $index) {
+                  <li [class.done]="i <= statusIndex()" [attr.aria-current]="i === statusIndex() ? 'step' : null">
+                    {{ status }}
+                  </li>
+                }
+              </ol>
+              <p>
+                {{ item.featured ? 'És una tasca destacada.' : 'No està marcada com a destacada.' }}
+              </p>
+            }
+            @default {
+              <app-task-detail [task]="item" />
+            }
+          }
+        </section>
+
+        @defer (on viewport) {
+          <app-related-tasks [category]="item.category" [excludeId]="item.id" />
+        } @placeholder (minimum 300ms) {
+          <p class="placeholder">Tasques relacionades (es carreguen en fer scroll)…</p>
+        } @loading (minimum 300ms) {
+          <p class="loading" role="status">
+            <span class="spinner" aria-hidden="true"></span>
+            Carregant tasques relacionades…
+          </p>
+        } @error {
+          <p class="placeholder">No s'han pogut carregar les tasques relacionades.</p>
+        }
+      </article>
+    }
+  }
+}

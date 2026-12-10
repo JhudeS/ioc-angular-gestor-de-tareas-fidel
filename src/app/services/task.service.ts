@@ -86,6 +86,12 @@ export class TaskService {
     );
   }
 
+  public getById(id: string): Observable<Task> {
+    return this.http
+      .get<TaskApiResponse>(`${this.tasksUrl}/${encodeURIComponent(id)}`)
+      .pipe(map((response) => adaptTask(response)));
+  }
+
   public countResults(term: string): Observable<number> {
     return this.getTasks({ text: term, category: '' }).pipe(map((tasks) => tasks.length));
   }
@@ -101,6 +107,9 @@ export class TaskService {
     if (error instanceof HttpErrorResponse) {
       if (error.status === 0) {
         return "L'API no respon. Comprova que està en marxa amb npm run api.";
+      }
+      if (error.status === 404) {
+        return "No s'ha trobat cap tasca amb aquest identificador.";
       }
       return `L'API ha retornat un error (${error.status} ${error.statusText}).`;
     }
